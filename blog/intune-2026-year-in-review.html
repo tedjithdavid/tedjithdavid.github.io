@@ -101,11 +101,15 @@
       padding: 48px 20px 34px
     }
 
-    .hero:before {
-      content: 'HOME / BLOGS / INTUNE 2026';
+    .crumb {
       font-size: 12px;
       color: #b9ccff;
       letter-spacing: .1em
+    }
+
+    .crumb a,
+    .brand a {
+      color: inherit
     }
 
     .hero h1 {
@@ -530,7 +534,7 @@
         color: black
       }
 
-      .hero:before {
+      .crumb {
         color: black
       }
 
@@ -566,10 +570,11 @@
 
 <body>
   <div class="brand">
-    <div class="wrap"><b>Ted - <span>The Cloud Admin</span></b><span class="blog-label">Blogs / Endpoint Engineering</span></div>
+    <div class="wrap"><b>Ted - <span>The Cloud Admin</span></b><span class="blog-label"><a href="https://tedthecloudadmin.com/#blog">Blogs</a> / Endpoint Engineering</span></div>
   </div>
   <div class="hero-shell">
     <header class="hero">
+      <div class="crumb"><a href="https://tedthecloudadmin.com/">HOME</a> / <a href="https://tedthecloudadmin.com/#blog">BLOGS</a> / INTUNE 2026</div>
       <h1>Microsoft Intune 2026 – Complete Year-in-Review</h1>
       <p>Major Product Releases, General Availability, Public Previews and Admin Center Improvements</p>
       <p>By Tedjith David | 01 January to 31 December 2026 | 46 capabilities</p>
@@ -597,7 +602,7 @@
       </select></label><button id="csv">Export CSV</button><span id="count"></span><button id="reset">Reset</button><button onclick="window.print()">Print / PDF</button></div>
   <main>
     <aside><small>REPORT SECTIONS</small>
-      <nav><a href="#s1">1. Executive Summary</a><a href="#s2">2. Release Timeline</a><a href="#s3">3. Feature Analysis</a><a href="#s4">4. Admin Center Changes</a><a href="#s5">5. Top 20 Updates</a><a href="#s6">6. Platform Summary</a><a href="#s7">7. Engineering Recommendations</a><a href="#s8">8. Final Assessment</a><a href="#s9">9. Research Limitations</a></nav><small>FEATURE CATEGORIES</small>
+      <nav><a href="#s1">1. Executive Summary</a><a href="#s2">2. Release Timeline</a><a href="#s3">3. Feature Analysis</a><a href="#s4">4. Admin Center Changes</a><a href="#s5">5. Top 20 Updates</a><a href="#s6">6. Platform Summary</a></nav><small>FEATURE CATEGORIES</small>
       <nav><a href="#cat-A">Admin Center<b>6</b></a><a href="#cat-B">Windows<b>8</b></a><a href="#cat-C">Applications<b>3</b></a><a href="#cat-D">Endpoint Security<b>5</b></a><a href="#cat-E">Intune Suite<b>4</b></a><a href="#cat-F">Apple<b>8</b></a><a href="#cat-G">Android<b>7</b></a><a href="#cat-H">Identity and Compliance<b>1</b></a><a href="#cat-I">Analytics and Automation<b>1</b></a><a href="#cat-J">Emerging Technologies<b>3</b></a></nav>
     </aside>
     <div class="content">
@@ -1797,46 +1802,6 @@
           <li><a href="#f33">Android bulk eSIM</a></li>
           <li><a href="#f34">Managed Home Screen Teams calls</a></li>
           <li><a href="#f45">Android Enterprise local actions</a></li>
-        </ul>
-      </section>
-      <section id="s7">
-        <h2>7. Engineering Recommendations</h2>
-        <h3>Production candidates</h3>
-        <ol>
-          <li>Enhanced inventory: configure Properties Catalog, pilot, validate metadata and expand.</li>
-          <li>EAM: identify eligible apps and validate version detection and compatibility.</li>
-          <li>Maintenance windows: verify builds and local-time update initiation.</li>
-          <li>Multi Admin Approval: separate roles and test approval and audit workflows.</li>
-          <li>EPM: scope elevation policies narrowly and remove unnecessary standing privilege after testing.</li>
-        </ol>
-        <h3>Lab candidates</h3>
-        <p>Intune Deployments: test assignments, pause/resume, reporting and approval interactions; do not assume rollback. Vulnerability Remediation Agent: verify permissions, Defender data and human approval. Perception: verify source queries and evidence if eligible.</p>
-        <h3>Review existing processes</h3>
-        <p>Autopilot prioritisation, update rings and deadlines, packaging and supersedence, role assignments, scope tags, compliance and Conditional Access. Automate inventory reporting, eligible app updates and Android shared-device sign-out.</p>
-        <h3>Illustrative rollout for 10,000–50,000+ devices</h3>
-        <ul>
-          <li>Lab: 10–50</li>
-          <li>Technical pilot: 100–250</li>
-          <li>Business pilot: 500–1,000</li>
-          <li>Controlled production: 2,000–5,000</li>
-          <li>Broad production: remaining eligible fleet</li>
-        </ul>
-        <p>Illustrative, not Microsoft limits. Maintain test assignments, rollback procedures, ownership and reporting validation.</p>
-      </section>
-      <section id="s8">
-        <h2>8. Final Assessment</h2>
-        <p>Intune increasingly coordinates deployment governance, application lifecycle, provisioning identity and security operations. Entra integration strengthens device trust through Autopilot and Platform SSO; Defender vulnerability signals inform remediation; Windows 365 provisioning becomes more consistent. AI adds investigation and prioritisation, but limited previews do not replace production governance. The research records retirement of Policy Configuration Agent and Change Review Agent effective 31 August 2026.</p>
-        <p>Endpoint Engineers should strengthen automation and troubleshooting; architects should focus on identity, entitlement and least privilege; Workplace Technology teams should align provisioning, support and security operations.</p>
-      </section>
-      <section id="s9">
-        <h2>9. Research Limitations</h2>
-        <p class="warning">Research scope: the original review examined all 12 monthly announcements, but the full weekly service archive and exact first-availability dates were not established. Last weekly evidence was through the week of 14 December. The 46 entries are an identified inventory, not a certified exhaustive history. Planned-only and private-preview features were excluded; official announcements remain linked for release qualifications. Technical notes are condensed from the original research.</p>
-        <ul>
-          <li><a href="https://techcommunity.microsoft.com/category/microsoftintune/blog/microsoftintuneblog">Intune Blog</a></li>
-          <li><a href="https://learn.microsoft.com/en-us/intune/whats-new/">What’s New</a></li>
-          <li><a href="https://learn.microsoft.com/en-us/intune/fundamentals/servicing-information">Servicing information</a></li>
-          <li><a href="https://learn.microsoft.com/en-us/intune/">Intune documentation</a></li>
-          <li><a href="https://learn.microsoft.com/en-us/intune/fundamentals/advanced-capabilities">Advanced capabilities</a></li>
         </ul>
       </section>
       <footer>
